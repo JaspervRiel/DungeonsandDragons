@@ -1,0 +1,46 @@
+@{
+    ViewData["Title"] = "Character";
+}
+
+@model List<Character>
+
+<div class="text-center">
+    <h1 class="display-4">"Dungeons and dragons"/<h1>
+        <br/>
+    <table
+        class="table table-striped table-bordered">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>level</th>
+                <th>Race</th>
+                <th>class</th>
+                <th>Strength</th>
+                <th>dexterity</th>
+                <th>constitution</th>
+                <th>intelligence</th>
+                <th>wisdom</th>
+                <th>charisma</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var character in Model)
+            {
+                <tr>
+                    <td>@character.Name</td>
+                    <td>@character.Level</td>
+                    <td>@character.Race</td>
+                    <td>@character.CharacterClass</td>
+                    <td>@character.Strength</td>
+                    <td>@character.Dexterity</td>
+                    <td>@character.Constitution</td>
+                    <td>@character.Intelligence</td>
+                    <td>@character.Wisdom</td>
+                    <td>@character.Charisma</td>
+                    <td><a asp-action="EditChar" asp-controller="Home" asp-route-id="@character.Id" class="btn btn-primary">Edit</a></td>
+                    <td><a asp-action="DeleteChar" asp-controller="Home" asp-route-id="@character.Id" class="btn btn-danger">Delete</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

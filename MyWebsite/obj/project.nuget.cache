@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "ehbQ2Bd06eQ=",
+  "success": true,
+  "projectFilePath": "/Users/jaspervanriel/Documents/Projects/DungeonsandDragons/MyWebsite/MyWebsite.csproj",
+  "expectedPackageFiles": [
+    "/Users/jaspervanriel/.nuget/packages/microsoft.entityframeworkcore/10.0.8/microsoft.entityframeworkcore.10.0.8.nupkg.sha512",
+    "/Users/jaspervanriel/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.8/microsoft.entityframeworkcore.abstractions.10.0.8.nupkg.sha512",
+    "/Users/jaspervanriel/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.8/microsoft.entityframeworkcore.analyzers.10.0.8.nupkg.sha512",
+    "/Users/jaspervanriel/.nuget/packages/microsoft.entityframeworkcore.inmemory/10.0.8/microsoft.entityframeworkcore.inmemory.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
