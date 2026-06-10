@@ -100,3 +100,4 @@
 /Users/jaspervanriel/Documents/Projects/DungeonsandDragons/MyWebsite/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.InMemory.dll
 /Users/jaspervanriel/Documents/Projects/DungeonsandDragons/MyWebsite/obj/Debug/net10.0/MyWebsite.csproj.AssemblyReference.cache
 /Users/jaspervanriel/Documents/Projects/DungeonsandDragons/MyWebsite/obj/Debug/net10.0/MyWebsite.csproj.Up2Date
+/Users/jaspervanriel/Documents/Projects/DungeonsandDragons/MyWebsite/obj/Debug/net10.0/MyWebsite.sourcelink.json

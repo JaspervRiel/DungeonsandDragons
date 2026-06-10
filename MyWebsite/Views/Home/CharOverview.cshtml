@@ -5,7 +5,7 @@
 @model List<Character>
 
 <div class="text-center">
-    <h1 class="display-4">"Dungeons and dragons"/<h1>
+    <h1 class="display-4">Dungeons and dragons</h1>
         <br/>
     <table
         class="table table-striped table-bordered">
@@ -21,6 +21,7 @@
                 <th>intelligence</th>
                 <th>wisdom</th>
                 <th>charisma</th>
+                <th>HP</th>
             </tr>
         </thead>
         <tbody>
@@ -37,6 +38,7 @@
                     <td>@character.Intelligence</td>
                     <td>@character.Wisdom</td>
                     <td>@character.Charisma</td>
+                    <td>@character.HP</td>
                     <td><a asp-action="EditChar" asp-controller="Home" asp-route-id="@character.Id" class="btn btn-primary">Edit</a></td>
                     <td><a asp-action="DeleteChar" asp-controller="Home" asp-route-id="@character.Id" class="btn btn-danger">Delete</a></td>
                 </tr>

@@ -14,5 +14,11 @@ namespace MyWebsite.Models
         public int Intelligence { get; set; }
         public int Wisdom { get; set; }
         public int Charisma { get; set; }
+
+        public int HitDie { get; set; }
+        public int HP { get; set; }
+        public int AC{get; set;} =10;
+        
+        }
     }
-}
+
