@@ -1,4 +1,7 @@
 using System.Diagnostics;
+namespace BCrypt.Net;
+
+using global::MyWebsite.Models;
 using Microsoft.AspNetCore.Mvc;
 using mywebsite.Models;
 using MyWebsite.Models;
@@ -70,6 +73,51 @@ public class HomeController : Controller
         }
         return RedirectToAction("CharOverview");
     }
+
+       public IActionResult Login()
+    {
+        return View();
+    }
+    [HttpPost]
+    public IActionResult Login(string email, string password)
+    {
+        var user = _context.Users.SingleOrDefault(u => u.Email == email && u.Password == BCrypt.HashPassword(password));
+        if (user != null)
+        {
+            // User is authenticated, redirect to the desired page
+            return RedirectToAction("Index");
+        }
+        else
+        {
+            // Invalid credentials, show an error message
+            ViewBag.ErrorMessage = "Invalid email or password.";
+            return View();
+        }
+        [HttpPost]
+        public IActionResult Register(string name, string email, string password)
+        {
+            // Check if the email is already registered
+            var existingUser = _context.Users.SingleOrDefault(u => u.Email == email);
+            if (existingUser != null)
+            {
+                ViewBag.ErrorMessage = "Email is already registered.";
+                return View();
+            }
+
+            // Create a new user and save it to the database
+            var newUser = new User
+            {
+                Name = name,
+                Email = email,
+                Password = BCrypt.HashPassword(password) // Hash the password before storing it
+            };
+            _context.Users.Add(newUser);
+            _context.SaveChanges();
+
+            // Redirect to the login page after successful registration
+            return RedirectToAction("Login");
+        }   
+    }   
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error()

@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div style="max-width: 420px; margin: 60px auto; padding: 24px; border: 1px solid #ccc; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); font-family: Arial, sans-serif;">
+    <h2 style="margin-bottom: 20px; text-align: center;">Register</h2>
+
+    <form asp-action="Register" method="post" style="display: grid; gap: 16px;">
+        <label for="username" style="font-weight: 600;">Username</label>
+        <input id="username" name="Username" type="text" required
+               style="width: 100%; padding: 10px; border: 1px solid #bbb; border-radius: 6px;" />
+
+        <label for="password" style="font-weight: 600;">Password</label>
+        <input id="password" name="Password" type="password" required
+               style="width: 100%; padding: 10px; border: 1px solid #bbb; border-radius: 6px;" />
+
+        <label for="confirmPassword" style="font-weight: 600;">Confirm Password</label>
+        <input id="confirmPassword" name="ConfirmPassword" type="password" required
+               style="width: 100%; padding: 10px; border: 1px solid #bbb; border-radius: 6px;" />
+
+        <button type="submit"
+                style="padding: 12px; background: #3b5998; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 16px;">
+            Create Account
+        </button>
+    </form>
+
+    <div style="margin-top: 18px; text-align: center; color: #666; font-size: 14px;">
+        Create an account to access the Dungeons & Dragons dashboard.
+    </div>
+</div>
